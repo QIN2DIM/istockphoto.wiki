@@ -14,6 +14,10 @@ A `_memory.yaml` file exists under each flag-named file (e.g. lizard), which rec
 
 ## Immortal Bird Synergy
 
-The authors limit the acquisition range and the operating power of the collector.
+The authors limit the acquisition range and the operating power of the collector. 
+- `pages∈[1,20]`
+- `concurrent_power∈[1, 16]`
 
-- `pages∈[1,20]`, `concurrent_power∈[1, 16]`
+Obviously, the vast majority of categories have more than 20 pages of search results, and on the other hand, the vast majority of developers have equipment that can withstand higher power concurrency, but for certain considerations, limitations must be made here.
+
+
