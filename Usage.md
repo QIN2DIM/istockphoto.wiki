@@ -21,7 +21,40 @@
 ### Search image by image
 
 ## MediaType
+```python
+class MediaType:
+    PHOTOS = "photography"
+    ILLUSTRATIONS = "illustration"
+    VECTORS = "illustration&assetfiletype=eps"
+    UNDEFINED = "undefined"
+    
+    OPTIONAL = {PHOTOS, ILLUSTRATIONS, VECTORS, UNDEFINED}
+    DEFAULT = PHOTOS
+```
 
 ## NumberOfPeople
+```python
+class NumberOfPeople:
+    NO_PEOPLE = "none"
+    ONE_PERSON = "one"
+    TWO_PEOPLE = "two"
+    GROUP_OF_PEOPLE = "group"
+    UNDEFINED = "undefined"
+
+    OPTIONAL = {NO_PEOPLE, ONE_PERSON, TWO_PEOPLE, GROUP_OF_PEOPLE, UNDEFINED}
+    DEFAULT = NO_PEOPLE
+```
 
 ## Orientations
+```python
+class Orientations:
+    SQUARE = "square"
+    VERTICAL = "vertical"
+    HORIZONTAL = "horizontal"
+    PANORAMIC_VERTICAL = "panoramicvertical"
+    PANORAMIC_HORIZONTAL = "panoramichorizontal"
+    UNDEFINED = "undefined"
+
+    OPTIONAL = {SQUARE, VERTICAL, HORIZONTAL, PANORAMIC_VERTICAL, PANORAMIC_HORIZONTAL, UNDEFINED}
+    DEFAULT = SQUARE
+```
