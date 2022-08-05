@@ -25,4 +25,4 @@ if __name__ == '__main__':
 
 ## `IstockPhotoDownloader().mining()`
 
-1. concurrent_power
+1. Specify the `concurrent_power` paramter
