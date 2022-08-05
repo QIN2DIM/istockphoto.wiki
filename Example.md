@@ -17,8 +17,8 @@ if __name__ == '__main__':
 
 ```
 
-2. Specify the `mediatype` parameter
-3. Specify the `number_of_people` parameter
-4. Specify the `orientations` parameter
+2. Specify the [`mediatype`](https://github.com/QIN2DIM/istockphoto/wiki/Usage#mediatype) parameter
+3. Specify the [`number_of_people`](https://github.com/QIN2DIM/istockphoto/wiki/Usage#numberofpeople) parameter
+4. Specify the [`orientations`](https://github.com/QIN2DIM/istockphoto/wiki/Usage#orientations) parameter
 5. Specify the `pages` parameter
 6. Specify the `backend` parameter
