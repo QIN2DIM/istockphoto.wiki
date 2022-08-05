@@ -26,3 +26,8 @@ if __name__ == '__main__':
 ## `IstockPhotoDownloader().mining()`
 
 1. Specify the `concurrent_power` paramter
+
+## `IstockPhotoDownloader().more_like_this()`
+
+1. Specify the `istock_id` parameter
+2. Specify the `similar` parameter
