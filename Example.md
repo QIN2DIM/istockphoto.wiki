@@ -1,4 +1,4 @@
-## IstockPhotoDownloader().__init__()
+## `IstockPhotoDownloader().__init__()`
 
 1. Clear filters
 
