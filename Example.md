@@ -22,3 +22,7 @@ if __name__ == '__main__':
 4. Specify the [`orientations`](https://github.com/QIN2DIM/istockphoto/wiki/Usage#orientations:~:text=DEFAULT%20%3D%20NO_PEOPLE-,Orientations,-class%20Orientations%3A) parameter
 5. Specify the `pages` parameter
 6. Specify the `backend` parameter
+
+## `IstockPhotoDownloader().mining()`
+
+1. concurrent_power
