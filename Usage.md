@@ -4,19 +4,17 @@
 
 ### Initialization parameters
 
-1. phrase
+| parameter        | required | Type    | description                                                  |
+| ---------------- | -------- | ------- | ------------------------------------------------------------ |
+| phrase           | YES      | string  | Search Keywords                                              |
+| mediatype        | NO       | string  | See more `MediaType()`                                       |
+| number_of_people | NO       | string  | See more `NumberOfPeople()`                                  |
+| orientations     | NO       | string  | See more `Orientations()`                                    |
+| pages            | NO       | int     | Number of pages collected.  `pages∈[1, 20]`                  |
+| flag             | NO       | boolean | The name of the parent file where the dataset is stored, the default is `phrase`.Just keep the default. Otherwise` flag = "undefined"` |
+| backend          | NO       | sting   | File storage path. By default, a new folder named `istock_dataset` is created in the current directory to store all images |
 
-2. mediatype
 
-3. number_of_people
-
-4. orientations
-
-5. pages
-
-6. flag
-
-7. backend
 
 ### Mining concurrent power
 
