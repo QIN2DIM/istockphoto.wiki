@@ -1,3 +1,5 @@
+## IstockPhotoDownloader().__init__()
+
 1. Clear filters
 
 ```python
