@@ -19,3 +19,9 @@
 ### Mining concurrent power
 
 ### Search image by image
+
+## MediaType
+
+## NumberOfPeople
+
+## Orientations
